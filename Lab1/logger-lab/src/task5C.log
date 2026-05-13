@@ -1,0 +1,5 @@
+2026-05-01 15:47:54,839 - sampleLogger - DEBUG - Debug message
+2026-05-01 15:47:54,840 - sampleLogger - INFO - Info message
+2026-05-01 15:47:54,840 - sampleLogger - WARNING - Warning message
+2026-05-01 15:47:54,840 - sampleLogger - ERROR - Error message
+2026-05-01 15:49:11,567 - sampleLogger - DEBUG - This is a debug message
